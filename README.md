@@ -41,15 +41,28 @@ AssignMate provides a simple platform to organize assignments and monitor their 
 
 ## Project Structure
 
+```text
 AssignMate/
 │
-├── index.html
-├── style.css
-├── script.js
+├── .github/
+│   └── workflows/
+│       └── tests.yml
+│
+├── public/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+├── test/
+│   └── server.test.js
+│
 ├── server.js
 ├── package.json
 ├── package-lock.json
+├── .gitignore
+├── screenshot.png
 └── README.md
+```
 
 ## Installation and Execution
 
@@ -58,17 +71,44 @@ AssignMate/
 3. Open the terminal.
 4. Install the required dependencies:
 
-   npm install
+```bash
+npm install
+```
 
 5. Start the server:
 
-   node server.js
+```bash
+node server.js
+```
 
 6. Open the browser and visit:
 
-   http://localhost:3000
+```text
+http://localhost:3000
+```
 
 7. The AssignMate application will be displayed.
+
+## Testing
+
+AssignMate includes two automated tests:
+
+1. Checks whether the homepage loads successfully.
+2. Checks whether a new assignment can be added successfully.
+
+Run the tests locally using:
+
+```bash
+npm test
+```
+
+### GitHub Actions
+
+GitHub Actions automatically runs the tests whenever code is pushed to the main branch or a pull request is created.
+
+The workflow is configured in `.github/workflows/tests.yml`.
+
+The latest workflow run completed successfully.
 
 ## Screenshots
 
