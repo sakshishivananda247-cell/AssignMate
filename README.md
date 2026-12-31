@@ -77,7 +77,3 @@ AssignMate/
 ## Live Demo
 
 https://assignmate-amber.vercel.app/
-
-## Demonstration Video
-
-[Watch AssignMate Demo](https://drive.google.com/file/d/1ZfUNFqa-Etk1FaavMxLZ4F92iZ2XkIOt/view?usp=sharing)

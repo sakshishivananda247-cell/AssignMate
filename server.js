@@ -41,6 +41,10 @@ app.delete("/api/assignments/:index", function(req, res) {
 });
 
 // Start server
-app.listen(3000, function() {
-    console.log("Server running on port 3000");
-});
+if (require.main === module) {
+    app.listen(3000, function() {
+        console.log("Server running on port 3000");
+    });
+}
+
+module.exports = app;
