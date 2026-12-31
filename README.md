@@ -72,6 +72,8 @@ AssignMate/
 
 ## Screenshots
 
-## Screenshots
-
 ![AssignMate Dashboard](screenshot.png)
+
+## Live Demo
+
+https://assignmate-amber.vercel.app/
