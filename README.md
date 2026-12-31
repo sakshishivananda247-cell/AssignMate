@@ -12,6 +12,12 @@ Students often struggle to manage multiple assignments, remember submission dead
 
 AssignMate provides a simple platform to organize assignments and monitor their completion status.
 
+## Approach
+
+AssignMate uses a simple web-based interface to help students manage their assignments. Students can add, view, edit, delete, and search assignments through the application.
+
+HTML, CSS, and JavaScript are used for the frontend, while Node.js and Express.js handle backend operations. Assignment details are stored in an in-memory array.
+
 ## Features
 
 1. Add new assignments.
@@ -101,6 +107,8 @@ Run the tests locally using:
 ```bash
 npm test
 ```
+
+These tests are important because they verify that the application homepage loads correctly and that the backend can successfully handle new assignment submissions. This helps identify problems in essential application functionality.
 
 ### GitHub Actions
 
