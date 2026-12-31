@@ -117,3 +117,7 @@ The latest workflow run completed successfully.
 ## Live Demo
 
 https://assignmate-amber.vercel.app/
+
+## Demo Video
+
+[Watch AssignMate Demo](https://drive.google.com/file/d/1ZfUNFqa-Etk1FaavMxLZ4F92iZ2XkIOt/view?usp=sharing)
